@@ -76,7 +76,7 @@ function Home() {
               borderRadius: '20px',
               border: '1px solid #ddd',
               cursor: 'pointer',
-              backgroundColor: '#fff'
+              backgroundColor: '#007bff'
             }}
           >
             {region}
